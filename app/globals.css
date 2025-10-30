@@ -1,0 +1,31 @@
+@import 'leaflet/dist/leaflet.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0b0b0b;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-coal text-white antialiased;
+}
+
+/***** Brand typography *****/
+.font-display { font-family: var(--font-playfair); }
+.font-sans { font-family: var(--font-inter); }
+
+/***** Gradients *****/
+.gradient-gold {
+  background: linear-gradient(135deg, #d4af37 0%, #f4e3c1 100%);
+}
+
+/***** Smooth scroll *****/
+html { scroll-behavior: smooth; }
+
+/***** Hide default focus outline; keep accessible ring *****/
+:focus { outline: none; }
